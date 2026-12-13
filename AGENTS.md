@@ -692,3 +692,7 @@ This repository is a mature static Next.js coloring page gallery with an accepte
 - Reuse I Love SVG conversion logic only after inspecting the real scripts, routes, utilities, presets, packages, and commands.
 - Treat any batch converter as an adapter around known conversion utilities, not as permission to process the full corpus.
 - Prefer deterministic JSON metadata and static asset paths for the eventual gallery.
+
+## AdSense safety
+
+Before any website work or QA, read [AdSense: production only](ai-issues/ADSENSE-PRODUCTION-ONLY.md). Do not load real ads in local, preview, staging, CI, or automated QA. Preserve live ads and consent.
